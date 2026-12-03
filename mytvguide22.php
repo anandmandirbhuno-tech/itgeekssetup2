@@ -186,14 +186,7 @@ h1 {
     font-size: 48px;
     line-height: 1;
     background: green;
-    width: 14%;
-    text-align: center;
-    margin: 0 auto;
-    margin-bottom: 20px;
-    border-radius: 112px;
-    color: #fff;
-    font-size: 26px;
-    padding: 10px;
+
 }
 
 .success h2 {
