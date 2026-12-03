@@ -244,6 +244,7 @@
       <nav class="nav" aria-label="Main">
         <a href="index.php#home">Home</a>
         <a href="index.php#guides">Guides</a>
+        <a href="/mytvguide.php">MYTV Guide</a>
         <a href="index.php#safety">Safety</a>
         <a href="index.php#faq">FAQ</a>
         <a href="index.php#about">About</a>
