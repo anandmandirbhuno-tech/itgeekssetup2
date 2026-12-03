@@ -222,7 +222,7 @@ h1 {
 .success .call {
     display: inline-block;
     margin: 12px auto 20px;
-    padding: 26px 14px;
+    padding: 18px 14px;
     border-radius: 63px;
     background: var(--support);
     color: #fff;
