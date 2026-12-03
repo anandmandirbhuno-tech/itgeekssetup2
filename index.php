@@ -157,7 +157,7 @@ details>div{padding:0 20px 8px}
 <body>
 <header class="top"><div class="wrap">
 <a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 27h8M16 22v5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>itgeekssetup.online</a>
-<nav class="nav" aria-label="Main"><a href="#home">Home</a><a href="#guides">Guides</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="#home">Home</a><a href="/mytvguide.php">Guides</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main><div class="page" id="home" data-title="itgeekssetup.online">
 
