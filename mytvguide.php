@@ -92,7 +92,7 @@
       background: var(--bg);
     }
     .article {
-      max-width: 900px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: clamp(24px, 4vw, 46px);
       background: var(--panel);
