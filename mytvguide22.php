@@ -47,7 +47,19 @@ h1 {
     letter-spacing: 0.3px;
     text-transform: uppercase;
 }
-
+.check span {
+    background: green;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 30px;
+    width: 65px;
+    height: 65px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    box-sizing: border-box;
+}
 .intro {
     max-width: 470px;
     margin: 0 auto 24px;
