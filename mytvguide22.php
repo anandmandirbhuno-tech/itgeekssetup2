@@ -86,6 +86,7 @@ h1 {
     font-size: 20px;
     letter-spacing: 2px;
     text-align: center;
+    text-transform: uppercase;
 }
 
 .code-input:focus {
