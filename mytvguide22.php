@@ -172,7 +172,7 @@ h1 {
 
 .success {
     display: none;
-    padding: 32px 18px 35px;
+    padding: 10px;
     background: #fff;
     color: #171717;
     text-align: center;
@@ -293,7 +293,7 @@ h1 {
 </section>
 
 <section class="success" id="success" aria-live="polite">
- <div class="check">✓</div>
+ <div class="check"><span>✓</span></div>
  <h2>CONTINUE YOUR DEVICE SETUP</h2>
  <p><strong>CODE VERIFIED & ACCEPTED!</strong></p>
  <p style="color:red;font-weight: 800;
