@@ -186,7 +186,7 @@ h1 {
     margin-bottom: 16px;
     font-size: 48px;
     line-height: 1;
-    background: green;
+  
 
 }
 
