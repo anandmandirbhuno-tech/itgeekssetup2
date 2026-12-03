@@ -223,7 +223,7 @@ h1 {
     display: inline-block;
     margin: 12px auto 20px;
     padding: 13px 24px;
-    border-radius: 3px;
+    border-radius: 63px;
     background: var(--support);
     color: #fff;
     font-weight: 700;
